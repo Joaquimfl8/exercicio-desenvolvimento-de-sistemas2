@@ -1,4 +1,4 @@
-QUANT_LETRAS: int = 6
+QUANT_NUMEROS: int = 6
 
 numeros_pares: list[int] = []
 
