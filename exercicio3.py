@@ -5,7 +5,7 @@ todas_notas: list[float] = []
 for i in range(QUANT_NOTAS):
     nota: float = float(input(f"Digite a {i + 1}º nota: "))
     
-    if nota <= 0 or nota <= 10:
+    if <= 0 nota <= 10:
         todas_notas.append(nota)
     else:
         break
